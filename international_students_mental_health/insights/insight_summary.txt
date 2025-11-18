@@ -1,0 +1,5 @@
+
+--- Insight Summary ---
+- Highest PHQ score (13.0) occurs at 10.0 years abroad.
+- Lowest PHQ score (0.0) occurs at 5.0 years abroad.
+- This suggests that students who stay abroad longer tend to show higher depression symptoms.
